@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Lucknow</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #1e3c72, #2a5298);
+            color: #fff;
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background-color: rgba(0, 0, 0, 0.3);
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+            animation: fadeIn 2s;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        nav button {
+            background-color: #fff;
+            color: #2a5298;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1em;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        nav button:hover {
+            background-color: #2a5298;
+            color: #fff;
+            transform: scale(1.1);
+        }
+
+        .places {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 0 50px 50px 50px;
+        }
+
+        .place-card {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            transition: transform 0.3s;
+        }
+
+        .place-card:hover {
+            transform: scale(1.05);
+        }
+
+        .place-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .place-card .content {
+            padding: 20px;
+        }
+
+        .place-card h2 {
+            margin: 0 0 10px 0;
+            font-size: 1.5em;
+        }
+
+        .place-card p {
+            margin: 0 0 10px 0;
+            line-height: 1.5;
+        }
+
+        .place-card .highlight {
+            font-weight: bold;
+            color: #ffd700;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-50px);}
+            to { opacity: 1; transform: translateY(0);}
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Explore the Beauty of Lucknow</h1>
+    </header>
+
+    <nav>
+        <button onclick="scrollToPlaces()">View Places</button>
+    </nav>
+
+    <section class="places" id="places">
+        <div class="place-card">
+            <img src="bara_imambara.jpg" alt="Bara Imambara">
+            <div class="content">
+                <h2>Bara Imambara</h2>
+                <p><span class="highlight">Year Built:</span> 1784 by Nawab Asaf-ud-Daula</p>
+                <p><span class="highlight">Highlights:</span> Famous for its central hall, which is one of the largest arched constructions without support beams. The Bhulbhulaiya labyrinth on the upper floor is a maze of narrow corridors attracting tourists from all over.</p>
+                <p><span class="highlight">Location:</span> Near Hussainabad, Lucknow</p>
+                <p><span class="highlight">Fun Fact:</span> The monument was built during a famine to provide employment to thousands of people.</p>
+            </div>
+        </div>
+
+        <div class="place-card">
+            <img src="chota_imambara.jpg" alt="Chota Imambara">
+            <div class="content">
+                <h2>Chota Imambara</h2>
+                <p><span class="highlight">Year Built:</span> 1838 by Nawab Muhammad Ali Shah</p>
+                <p><span class="highlight">Highlights:</span> Known as Imambara Hussainabad Mubarak, it houses beautiful chandeliers, intricate decorations, and Mughal-style architecture. Also features a clock tower and graves of the Nawab's family.</p>
+                <p><span class="highlight">Location:</span> Hussainabad, Lucknow</p>
+                <p><span class="highlight">Fun Fact:</span> Often called the 'Palace of Lights' due to its dazzling interior lighting during festivals.</p>
+            </div>
+        </div>
+
+        <div class="place-card">
+            <img src="Rumi-darwaza.jpg" alt="Rumi Darwaza">
+            <div class="content">
+                <h2>Rumi Darwaza</h2>
+                <p><span class="highlight">Year Built:</span> 1784 by Nawab Asaf-ud-Daula</p>
+                <p><span class="highlight">Highlights:</span> An iconic 60-foot tall gateway in Awadhi style. It serves as a city landmark and symbolizes Lucknow’s architectural elegance.</p>
+                <p><span class="highlight">Location:</span> Near Bara Imambara, Lucknow</p>
+                <p><span class="highlight">Fun Fact:</span> Its design is inspired by the Sublime Porte in Istanbul.</p>
+            </div>
+        </div>
+
+        <div class="place-card">
+            <img src="zoo.jpg" alt="Lucknow Zoo">
+            <div class="content">
+                <h2>Lucknow Zoological Park</h2>
+                <p><span class="highlight">Established:</span> 1980, also known as Nawab Wajid Ali Shah Zoological Garden</p>
+                <p><span class="highlight">Highlights:</span> Home to a wide range of animals including lions, tigers, elephants, and rare birds. A perfect family destination for wildlife lovers.</p>
+                <p><span class="highlight">Location:</span> Lucknow Cantonment</p>
+                <p><span class="highlight">Fun Fact:</span> The park includes a well-maintained lake and safari rides for visitors.</p>
+            </div>
+        </div>
+
+        <div class="place-card">
+            <img src="residency.jpg" alt="British Residency">
+            <div class="content">
+                <h2>British Residency</h2>
+                <p><span class="highlight">Year Built:</span> 18th Century</p>
+                <p><span class="highlight">Highlights:</span> Historic site from the 1857 revolt. The ruins reflect colonial architecture and bear memories of the Siege of Lucknow.</p>
+                <p><span class="highlight">Location:</span> Kaiserbagh, Lucknow</p>
+                <p><span class="highlight">Fun Fact:</span> A museum is housed nearby showcasing artifacts from the revolt period.</p>
+            </div>
+        </div>
+
+        <div class="place-card">
+            <img src="gomti.jpg" alt="Gomti Riverfront Park">
+            <div class="content">
+                <h2>Gomti Riverfront Park</h2>
+                <p><span class="highlight">Established:</span> 2017</p>
+                <p><span class="highlight">Highlights:</span> A modern urban park with walking tracks, cycling lanes, and recreational areas. Ideal for evening strolls with family.</p>
+                <p><span class="highlight">Location:</span> Along the Gomti River, Lucknow</p>
+                <p><span class="highlight">Fun Fact:</span> The park hosts cultural events and light shows during festivals.</p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function scrollToPlaces() {
+            document.getElementById('places').scrollIntoView({behavior: 'smooth'});
+        }
+    </script>
+</body>
+</html>

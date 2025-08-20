@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Welcome to Lucknow</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --primary:#e74c3c;
+      --card-bg:rgba(20,20,40,0.9);
+      --text-light:#f5f5f5;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      height:100%;
+      font-family:'Poppins',sans-serif;
+      background:linear-gradient(270deg,#0a0a2a,#0d1b4c,#142850,#0a0a2a);
+      background-size:600% 600%;
+      animation:gradientShift 15s ease infinite;
+      display:flex;align-items:center;justify-content:center;padding:32px;color:var(--text-light);
+    }
+    @keyframes gradientShift {
+      0% {background-position:0% 50%;}
+      50% {background-position:100% 50%;}
+      100% {background-position:0% 50%;}
+    }
+    .card{
+      width:100%;max-width:1000px;background:var(--card-bg);
+      border-radius:20px;box-shadow:0 15px 35px rgba(0,0,0,0.7);
+      display:grid;grid-template-columns:1fr 400px;overflow:hidden;
+    }
+    .hero{
+      padding:50px;display:flex;flex-direction:column;gap:20px;justify-content:center;
+    }
+    .tagline{font-size:14px;font-weight:600;letter-spacing:1px;color:var(--primary);text-transform:uppercase}
+    h1{font-size:42px;font-weight:700;color:var(--text-light);line-height:1.2}
+    p{font-size:16px;color:#ccc;}
+    .nav{display:flex;gap:14px;margin-top:20px;flex-wrap:wrap}
+    .btn{
+      padding:12px 22px;border-radius:12px;border:2px solid transparent;
+      font-weight:600;cursor:pointer;transition:all 0.3s;
+      box-shadow:0 6px 18px rgba(0,0,0,0.5);
+    }
+    .btn.primary{background:var(--primary);color:white;}
+    .btn.ghost{background:#1c1c3a;color:#f0f0f0;border:2px solid rgba(255,255,255,0.2)}
+    .btn:hover{transform:translateY(-5px);box-shadow:0 12px 28px rgba(0,0,0,0.7)}
+    .panel{
+      background:linear-gradient(135deg,#1c1c3a,#0f0f25);
+      display:flex;align-items:center;justify-content:center;flex-direction:column;padding:30px;gap:20px;
+      color:var(--text-light);
+    }
+    .badge{background:#2a2a5a;padding:8px 14px;border-radius:999px;font-weight:600;color:#f0f0f0}
+    .art{
+      width:100%;height:250px;border-radius:14px;background:linear-gradient(135deg,#223,#111);
+      display:flex;align-items:center;justify-content:center;color:#aaa;font-weight:600;border:2px dashed rgba(255,255,255,0.1);
+      background-image:url('beauty.jpg');
+      background-size:cover;background-position:center;
+    }
+    @media(max-width:900px){
+      .card{grid-template-columns:1fr}
+      .panel{order:-1}
+      h1{font-size:32px}
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <section class="hero">
+      <div class="tagline">Welcome</div>
+      <h1>मुस्कुराइए — आप लखनऊ में हैं!!</h1>
+      <p>This is a stylish landing page layout for the city of Nawabs..</p>
+      <nav class="nav">
+
+
+
+        <button class="btn ghost" id="btn-culture">Culture</button>
+<script>
+document.getElementById('btn-culture').addEventListener('click', function() {
+    window.location.href = 'culture.html';
+});
+</script>
+
+        <button class="btn ghost" id="btn-places">Places</button>
+
+<script>
+document.getElementById('btn-places').addEventListener('click', function() {
+    window.location.href = 'places.html';
+});
+</script>
+
+        <button class="btn ghost" id="btn-food">Food</button>
+<script>
+document.getElementById('btn-food').addEventListener('click', function() {
+    window.location.href = 'food.html';
+});
+</script>
+<button class="btn primary" id="btn-history">History</button>
+
+<script>
+document.getElementById('btn-history').addEventListener('click', function() {
+    window.location.href = 'history.html';
+});
+</script>
+
+
+      </nav>
+    </section>
+    <aside class="panel">
+      <div class="badge">Lucknow</div>
+      <div class="art">Image / Illustration Placeholder</div>
+      <small style="opacity:0.7">click button to see more.</small>
+    </aside>
+  </div>
+  <script>
+    document.querySelectorAll('.nav .btn').forEach(btn => {
+      btn.addEventListener('click', e => {
+        e.preventDefault();
+        console.log(btn.id + ' clicked — no content assigned.');
+        btn.animate([
+          { transform:'translateY(0)' },
+          { transform:'translateY(-6px)' },
+          { transform:'translateY(0)' }
+        ], {duration:400,easing:'ease-out'});
+      });
+    });
+  </script>
+</body>
+</html>
+
+
+

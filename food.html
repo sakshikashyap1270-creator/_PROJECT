@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Famous Food in Lucknow</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #1e3c72, #2a5298); /* Blue gradient */
+            color: #fff;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: rgba(0,0,0,0.4);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .food-card {
+            background-color: rgba(255,255,255,0.1);
+            border-radius: 15px;
+            margin: 15px;
+            width: 300px;
+            text-align: center;
+            padding: 20px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .food-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+        }
+
+        .food-card img {
+            width: auto;
+            height: auto;
+            border-radius: auto;
+        }
+
+        .food-card h2 {
+            margin: 15px 0 10px 0;
+            font-size: 1.5em;
+        }
+
+        .food-card p {
+            font-size: 1em;
+            line-height: 1.5;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: rgba(0,0,0,0.4);
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Famous Food of Lucknow</h1>
+        <p>Explore the culinary delights and where to enjoy them!</p>
+    </header>
+
+    <div class="container">
+        <!-- Tunday Kababi -->
+        <div class="food-card">
+            <img src="tundaykabab.jpg" alt="Tunday Kababi">
+            <h2>Tunday Kababi</h2>
+            <p>Famous for its melt-in-mouth galouti kebabs, available at Tunday Kababi near Chowk, Lucknow.</p>
+        </div>
+        <!-- Kulfi Falooda -->
+        <div class="food-card">
+            <img src="faluda.jpg" alt="Kulfi Falooda">
+            <h2>Kulfi Falooda</h2>
+            <p>Sweet treat with creamy kulfi and rose-flavored falooda. Try it at Ram Asrey & Sons in Hazratganj.</p>
+        </div>
+
+        <!-- Sheermal -->
+        <div class="food-card">
+            <img src="sheermal.jpg" alt="Sheermal">
+            <h2>Sheermal</h2>
+            <p>Delicious saffron-flavored flatbread, best paired with kebabs. Get it at Shahnai Bakery, Lucknow.</p>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 Explore Lucknow Foods
+    </footer>
+</body>
+</html>

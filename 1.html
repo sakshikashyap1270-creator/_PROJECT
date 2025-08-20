@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Lucknow</title>
+<style>
+body {
+    margin:0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(120deg, #ffda44, #ff6f61, #6a5acd);
+    background-size: 300% 300%;
+    animation: gradientBG 15s ease infinite;
+    color:#fff;
+    line-height:1.6;
+}
+
+@keyframes gradientBG {
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container {
+    max-width:1000px;
+    margin:50px auto;
+    padding:20px;
+    background: rgba(0,0,0,0.5);
+    border-radius:20px;
+    backdrop-filter: blur(10px);
+    box-shadow:0 8px 40px rgba(0,0,0,0.5);
+}
+
+h1 {
+    text-align:center;
+    font-size:3rem;
+    color:#ffd700;
+    margin-bottom:20px;
+    text-shadow:0 0 10px #ffd700, 0 0 20px #ff6f61;
+}
+
+p {
+    margin-bottom:15px;
+}
+
+.tabs {
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-bottom:30px;
+    flex-wrap:wrap;
+}
+
+.tab-btn {
+    padding:12px 25px;
+    cursor:pointer;
+    border:none;
+    border-radius:25px;
+    background: rgba(255,255,255,0.2);
+    color:#fff;
+    font-weight:bold;
+    transition:all 0.3s;
+}
+.tab-btn:hover, .tab-btn.active {
+    background: linear-gradient(45deg, #ff6f61, #ffd700);
+    color:#000;
+    transform: scale(1.05);
+}
+
+.tab-content {
+    display:none;
+    animation: fadeIn 0.5s ease forwards;
+}
+.tab-content.active { display:block; }
+
+.tab-content img {
+    max-width:100%;
+    margin:15px 0;
+    border-radius:15px;
+    transition: transform 0.3s;
+}
+.tab-content img:hover { transform: scale(1.05); }
+
+@keyframes fadeIn {
+    from{opacity:0; transform: translateY(20px);}
+    to{opacity:1; transform: translateY(0);}
+}
+
+@media(max-width:768px){
+    h1{ font-size:2rem; }
+    .tab-btn{ padding:10px 20px; font-size:0.9rem;}
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>About Lucknow</h1>
+    
+    <div class="tabs">
+        <button class="tab-btn active" onclick="showTab('history')">History</button>
+        <button class="tab-btn" onclick="showTab('culture')">Culture</button>
+        <button class="tab-btn" onclick="showTab('food')">Food</button>
+        <button class="tab-btn" onclick="showTab('monuments')">Monuments</button>
+        <button class="tab-btn" onclick="showTab('people')">Famous Personalities</button>
+    </div>
+    
+    <div id="history" class="tab-content active">
+        <h2>History of Lucknow</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Bara_Imambara_Lucknow.jpg" alt="Bara Imambara">
+        <p>Lucknow, the capital of Uttar Pradesh, evolved as a cultural and political center under the Nawabs of Awadh in the 18th century. It was renowned for its sophisticated governance, art, and architecture.</p>
+        <p>The city played a major role during the 1857 uprising, also called the First War of Indian Independence. Historical sites still reflect the grandeur of the Nawabi era.</p>
+    </div>
+    
+    <div id="culture" class="tab-content">
+        <h2>Culture & Heritage</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/14/Kathak_dance.jpg" alt="Kathak Dance">
+        <p>Lucknow is a hub for traditional arts and crafts. Kathak dance, Urdu poetry, and Chikan embroidery are famous across India. The city celebrates festivals with great enthusiasm, showcasing Nawabi etiquette and hospitality.</p>
+        <p>Music, literature, and classical performances remain integral, keeping the rich heritage alive for generations.</p>
+    </div>
+    
+    <div id="food" class="tab-content">
+        <h2>Culinary Delights</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Lucknowi_Biryani.jpg" alt="Lucknowi Biryani">
+        <p>Lucknow is renowned for Awadhi cuisine. Some must-try dishes:</p>
+        <ul>
+            <li>Tunday Kababi – world-famous melt-in-mouth kebabs</li>
+            <li>Lucknawi Biryani – aromatic and flavorful rice dish</li>
+            <li>Sheermal & Kulcha – traditional breads</li>
+            <li>Sweet delicacies like Gulab Jamun, Peda, and Kulfi</li>
+        </ul>
+    </div>
+    
+    <div id="monuments" class="tab-content">
+        <h2>Famous Monuments</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0a/Rumi_Darwaza_Lucknow.jpg" alt="Rumi Darwaza">
+        <p>Lucknow is rich with historical architecture. Iconic monuments include:</p>
+        <ul>
+            <li>Bara Imambara & Bhulbhulaiya</li>
+            <li>Chota Imambara</li>
+            <li>Rumi Darwaza – the majestic gateway</li>
+            <li>British Residency – historical site</li>
+        </ul>
+    </div>
+    
+    <div id="people" class="tab-content">
+        <h2>Famous Personalities</h2>
+        <p>Lucknow has been home to numerous cultural and political figures:</p>
+        <ul>
+            <li>Begum Hazrat Mahal – freedom fighter</li>
+            <li>Mir Taqi Mir – Urdu poet</li>
+            <li>Ali Sardar Jafri – poet & writer</li>
+            <li>Famous Nawabs of Awadh – patrons of arts & architecture</li>
+        </ul>
+    </div>
+</div>
+
+<script>
+function showTab(tabId){
+    document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+    event.currentTarget.classList.add('active');
+    
+    document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
+    document.getElementById(tabId).classList.add('active');
+}
+</script>
+
+</body>
+</html>
+
+
+

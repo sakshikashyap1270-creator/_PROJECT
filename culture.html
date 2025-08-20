@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucknow Culture</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin:0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg,#0d1b4c,#142850);
+      color: #f5f5f5;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 50px 20px;
+    }
+    h1 {
+      text-align: center;
+      font-size: 48px;
+      margin-bottom: 20px;
+      color: #ffdd59;
+      text-shadow: 2px 2px 10px rgba(0,0,0,0.4);
+    }
+    p.lead {
+      text-align: center;
+      font-size: 18px;
+      max-width: 800px;
+      margin: 0 auto 40px auto;
+      line-height: 1.6;
+      color: #dcdcdc;
+    }
+    .culture-section {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      background: rgba(255,255,255,0.05);
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.7);
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .card-content {
+      padding: 20px;
+    }
+    .card-content h3 {
+      margin: 0 0 10px 0;
+      color: #ffdd59;
+    }
+    .card-content p {
+      margin: 0;
+      color: #dcdcdc;
+      line-height: 1.5;
+    }
+    @media(max-width:600px){
+      h1 { font-size:36px; }
+      p.lead { font-size:16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Culture of Lucknow</h1>
+    <p class="lead">Lucknow, the city of Nawabs, is renowned for its rich cultural heritage, music, dance, and culinary arts. Explore the timeless traditions and vibrant lifestyle that make Lucknow unique.</p>
+
+    <div class="culture-section">
+      <div class="card">
+        <img src="kathak.jpg" alt="Kathak Dance">
+        <div class="card-content">
+          <h3>Performing Arts</h3>
+          <p>Lucknow is famous for classical dance forms like Kathak and musical traditions that have evolved over centuries.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="kabab.jpg" alt="Cuisine">
+        <div class="card-content">
+          <h3>Cuisine</h3>
+          <p>The city offers exquisite Awadhi cuisine, including kebabs, biryanis, and sweets that reflect its royal heritage.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="chikankari.jpg" alt="Chikankari Embroidery">
+        <div class="card-content">
+          <h3>Handicrafts</h3>
+          <p>Chikankari embroidery and other traditional crafts showcase the artistic skills of Lucknow's artisans.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
